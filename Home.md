@@ -7,5 +7,9 @@ The course is on Pluralsight :  [GitHub: Getting Started](https://app.pluralsigh
 
 ***
 
+## What is GitPSCourse 
+
+This repo is just for demo purposes and exploring how to do things on GitHub
+
 
 
